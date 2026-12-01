@@ -73,7 +73,7 @@ Note that not all options are available for all vendors, and not all listed vend
 				<key>destination_path</key>
 				<string>%RECIPE_CACHE_DIR%/payload</string>
 				<key>pkg_payload_path</key>
-				<string>%RECIPE_CACHE_DIR%/unpack/net.temurin.17.jdk.pkg/Payload</string>
+				<string>%RECIPE_CACHE_DIR%/unpack/payload.pkg/Payload</string>
 				<key>purge_destination</key>
 				<false/>
 			</dict>
